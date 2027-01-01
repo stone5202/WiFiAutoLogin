@@ -1,7 +1,7 @@
 #!/bin/bash
 # 建置「Wi-Fi 自動登入.app」。需要 Xcode，只用它的命令列工具。
 #   ./build.sh            開發版 → build/
-#   ./build.sh --release  公開版 → build/release/，一律臨時簽章（開發憑證的名稱含個人信箱，不放進公開的檔案）
+#   ./build.sh --release  公開版 → build/release/，用固定的自簽憑證，更新後權限才會保留（開發憑證的名稱含個人信箱，不放進公開的檔案）
 # 公開版建好後，用 python3 -I tools/make-appcast.py 產生 DMG 和更新清單。
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -13,7 +13,7 @@ fi
 
 NAME="Wi-Fi 自動登入.app"
 if [ "${1:-}" = "--release" ]; then
-    OUT=build/release; IDENTITY=-
+    OUT=build/release; IDENTITY="${SIGN_IDENTITY:-WiFiAutoLogin Release Signing}"
 else
     # 用固定的開發憑證簽章，重新建置後定位權限才不會失效；沒有憑證時改用臨時簽章。
     OUT=build; IDENTITY="${SIGN_IDENTITY:-$(security find-identity -v -p codesigning 2>/dev/null | awk '/Apple Development/ {print $2; exit}')}"; IDENTITY="${IDENTITY:--}"

@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <sub>0.1 測試版 · macOS 14 以上 · Apple 晶片 · 介面為繁體中文 · 免費、MIT 授權</sub>
+  <sub>0.1.1 測試版 · macOS 14 以上 · Apple 晶片 · 介面為繁體中文 · 免費、MIT 授權</sub>
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@ Wi‑Fi 自動登入會定時檢查網路。一被擋住，就在背景打開登
 
 到「設定 → 一般 → 更新」按「立即檢查」，或打開「自動檢查新版本」，每天檢查一次。自動檢查預設關閉。你按下安裝後，才會下載、核對簽章並重新啟動。
 
-更新後如果讀不到 Wi‑Fi 名稱，請重新允許定位權限。
+從 0.1 更新後如果讀不到 Wi‑Fi 名稱，請重新允許一次定位權限。
 
 ## 隱私
 
@@ -90,7 +90,7 @@ cd WiFiAutoLogin
 tools/portal-test/run.sh     # 登入頁按鈕判斷與網路狀態測試
 ```
 
-發布時，先遞增 `Info.plist` 的版本與 build，再執行 `./build.sh --release` 和 `python3 -I tools/make-appcast.py`。把 `build/WiFiAutoLogin.dmg` 和 `build/appcast.xml` 一起附到最新的 Release。自行分支發布時，請換掉識別碼、簽署金鑰和更新網址。
+發布時，先遞增 `Info.plist` 的版本與 build，再執行 `./build.sh --release` 和 `python3 -I tools/make-appcast.py`。把 `build/WiFiAutoLogin.dmg` 和 `build/appcast.xml` 一起附到最新的 Release。自行分支發布時，請換掉識別碼、簽章憑證、簽署金鑰和更新網址。
 
 </details>
 

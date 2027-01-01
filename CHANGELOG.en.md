@@ -4,6 +4,11 @@
   <a href="CHANGELOG.md">繁體中文</a> · <strong>English</strong>
 </p>
 
+## 0.1.1 — 2027-01-01
+
+- Now signed with a fixed certificate, so macOS recognizes an updated copy as the same app and you don't have to allow Location access after every update.
+- If the Wi‑Fi name is missing after updating from 0.1, allow Location access one more time.
+
 ## 0.1 — 2027-01-01
 
 First public beta.

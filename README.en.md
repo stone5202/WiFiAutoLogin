@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <sub>0.1 beta · macOS 14 or later · Apple silicon · Interface in Traditional Chinese · Free, MIT License</sub>
+  <sub>0.1.1 beta · macOS 14 or later · Apple silicon · Interface in Traditional Chinese · Free, MIT License</sub>
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@ Already using [MyNetBatt](https://github.com/stone5202/MyNetBatt)? It has the sa
 
 In Settings → 一般 (General) → 更新 (Updates), click 立即檢查 to check now, or turn on 自動檢查新版本 to check once a day. Automatic checks are off by default. An update is downloaded, verified and installed only after you confirm.
 
-If the Wi‑Fi name is missing after an update, allow Location access again.
+If the Wi‑Fi name is missing after updating from 0.1, allow Location access one more time.
 
 ## Privacy
 
@@ -90,7 +90,7 @@ cd WiFiAutoLogin
 tools/portal-test/run.sh     # login button and network state tests
 ```
 
-To publish, increment the version and build in `Info.plist`, then run `./build.sh --release` and `python3 -I tools/make-appcast.py`. Attach both `build/WiFiAutoLogin.dmg` and `build/appcast.xml` to the latest release. Forks should use their own bundle ID, signing key and update URL.
+To publish, increment the version and build in `Info.plist`, then run `./build.sh --release` and `python3 -I tools/make-appcast.py`. Attach both `build/WiFiAutoLogin.dmg` and `build/appcast.xml` to the latest release. Forks should use their own bundle ID, signing certificate, update key and update URL.
 
 </details>
 
